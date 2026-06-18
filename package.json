@@ -15,7 +15,7 @@
     "yarn": "3.6.4"
   },
   "devDependencies": {
-    "@babel/core": "^7.23.2",
+    "@babel/core": "^7.29.6",
     "@babel/preset-typescript": "^7.23.2",
     "core-js": "^3.33.0",
     "markdownlint-cli": "^0.37.0",

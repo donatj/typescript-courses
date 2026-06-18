@@ -38,7 +38,7 @@
     "typography-theme-wordpress-2016": "^0.16.19"
   },
   "devDependencies": {
-    "@babel/core": "^7.23.2",
+    "@babel/core": "^7.29.6",
     "@babel/preset-typescript": "^7.23.2",
     "@testing-library/cypress": "^10.0.1",
     "@types/jest": "^27.5.2",
