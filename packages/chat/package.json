@@ -22,7 +22,7 @@
     "react-router-dom": "^5.3.4"
   },
   "devDependencies": {
-    "@babel/core": "^7.23.2",
+    "@babel/core": "^7.29.6",
     "@parcel/config-default": "^2.10.0",
     "@parcel/optimizer-data-url": "^2.10.0",
     "@parcel/packager-ts": "^2.10.0",
